@@ -1,0 +1,43 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-[#FDFBF7] text-[#1E293B] font-sans antialiased;
+  }
+}
+
+/* Custom styles for animations and specific premium layouts */
+.text-gradient {
+  background: linear-gradient(135deg, #1E293B 0%, #0F172A 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.gold-gradient {
+  background: linear-gradient(135deg, #C5A880 0%, #D4AF37 100%);
+}
+
+.rust-gradient {
+  background: linear-gradient(135deg, #C2410C 0%, #B45309 100%);
+}
+
+/* Page transitions / subtle fade */
+.fade-in {
+  animation: fadeIn 0.8s ease-out forwards;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
